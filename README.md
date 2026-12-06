@@ -1,7 +1,4 @@
-# tcp-json-lru-proxy
-Multi-threaded TCP proxy with an LRU cache sitting between a persistent CLI client and backend server.
-# tcp-json-lru-proxy
-
+# tcp-json-LRU-proxy
 Client, caching proxy, and backend server talking line-delimited JSON over persistent TCP sockets.
 
 ## Components
