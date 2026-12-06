@@ -163,7 +163,7 @@ def handle_client(conn: socket.socket, addr, cache: LRUCache): #פונקציה �
                 pass
 
 def main(): # כניסה לתוכנית ואתחול ראשוני לפני הפעלת השרת
-    ap = argparse.ArgumentParser(description="JSON TCP server (calc/gpt) — student skeleton")
+    ap = argparse.ArgumentParser(description="JSON TCP server (calc/gpt)")
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=5555)
     ap.add_argument("--cache-size", type=int, default=128)
